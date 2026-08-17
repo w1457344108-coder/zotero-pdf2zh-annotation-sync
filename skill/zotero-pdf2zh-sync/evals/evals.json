@@ -1,0 +1,29 @@
+{
+  "skill_name": "zotero-pdf2zh-sync",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "把 Zotero 当前选中的 mono 译文标注同步到英文原稿，先只做 dry-run，不要写入。",
+      "expected_output": "Checks plugin status, resolves one source and target, runs a read-only plan, and does not commit.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "同步 TASER 的 dual 标注到 Full Text PDF；高置信可以写，任何低置信候选先给我选。",
+      "expected_output": "Prepares before commit, auto-writes only a ready plan, and presents every low-confidence decision before resolving it.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "撤销上一次 PDF2zh 标注同步；先告诉我如果英文标注后来改过会怎样，不要实际撤销。",
+      "expected_output": "Explains guarded local undo and post-batch conflicts without calling undo because the user requested preview only.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "用 pdf2zh 把这篇英文论文翻译成中文，并帮我总结方法。",
+      "expected_output": "Does not use the annotation-sync workflow because the request is translation and summarization, not annotation synchronization.",
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "manifest_version": 2,
+  "name": "PDF2zh Annotation Sync",
+  "version": "0.1.2",
+  "description": "Synchronize PDF2zh annotations to an English Zotero PDF attachment.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "pdf2zh-annotation-sync@codex.local"
+    }
+  },
+  "applications": {
+    "zotero": {
+      "id": "pdf2zh-annotation-sync@codex.local",
+      "update_url": "https://pdf2zh-annotation-sync.invalid/update.json",
+      "strict_min_version": "9.0",
+      "strict_max_version": "9.*"
+    }
+  },
+  "bootstrap": true
+}

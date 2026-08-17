@@ -1,0 +1,4 @@
+interface:
+  display_name: "Zotero PDF2zh 标注同步"
+  short_description: "把 PDF2zh 译文中的标注、批注和笔记链接安全同步到英文原稿"
+  default_prompt: "Use $zotero-pdf2zh-sync to prepare and synchronize the selected PDF2zh annotations to the matching English Zotero PDF."
